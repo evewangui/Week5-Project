@@ -1,0 +1,27 @@
+# UiPath specific
+.local/
+.screenshots/
+.settings/
+.tmh/
+.objects/
+*.log
+
+# Execution results
+Output/
+Temp/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+
+# NuGet packages (optional - you might want to include these)
+.nuget/
+packages/
+*.nupkg
